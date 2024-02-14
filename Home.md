@@ -1,0 +1,2 @@
+![git wc](https://cdn.discordapp.com/attachments/1005261417227759697/1207345248825511946/Screenshot_2024-02-12_104855.png?ex=65df4ee2&is=65ccd9e2&hm=589d17e14ffdc87a0e933efa57b0c84c6a1d41233fe8d3281a4c2da17455fa80&)Welcome to the git-cp wiki!
+![git wc 2](https://cdn.discordapp.com/attachments/1005261417227759697/1207345430971547708/Screenshot_2024-02-12_104908.png?ex=65df4f0e&is=65ccda0e&hm=f499cbc1bf54c94880c66b175dc935be391ad13dc1a7a2548cf580fe5480152c&)
